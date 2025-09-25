@@ -11,7 +11,7 @@ public class MathApp {
             value you want. Print the answer (i.e "The highest salary is …")
          */
 
-        //variables to represent bob and garys salary
+        //variables to represent bob and gary salary
         int bobSalary =  45000;
         int garySalary = 185000;
 
@@ -50,7 +50,7 @@ public class MathApp {
         double squareRoot = Math.sqrt(squareIndices);
         System.out.println("The square root is " + squareRoot);
 
-        // 5. Distance between points: sqrt of [(x2 - x1)^2 + (y2, y1)^2] = Distance
+        // 5. Distance between points: sqrt of [(x2 - x1)^2 + (y2 - y1)^2] = Distance
         int x1 = 5, y1 = 10, x2 = 85, y2 = 50;
         double distance = Math.sqrt(Math.pow(x2 - x1, 2) + Math.pow(y2 - y1, 2));
         System.out.println("The distance between points (5,10) and (85, 50): " + distance);
